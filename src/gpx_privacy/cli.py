@@ -7,6 +7,7 @@ import sys
 import tempfile
 from dataclasses import asdict
 from pathlib import Path
+from typing import Optional
 
 from .track import MAX_INPUT_BYTES, GPXError, inspect_gpx, redact_gpx
 
@@ -22,7 +23,7 @@ def _write_new_file(path: Path, data: bytes) -> None:
         temp_path.unlink()
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     inspect = commands.add_parser("inspect", help="print track geometry statistics as JSON")

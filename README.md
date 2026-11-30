@@ -4,7 +4,7 @@ GPX Privacy is an offline command-line tool and Python library for inspecting GP
 
 ## Install
 
-Clone this repository and run `python -m pip install .` from its root. GPX Privacy requires Python 3.10 or later and has no runtime dependencies.
+Clone this repository and run `python -m pip install .` from its root. GPX Privacy requires Python 3.9 or later and has no runtime dependencies.
 
 ## Inspect or redact a track
 
