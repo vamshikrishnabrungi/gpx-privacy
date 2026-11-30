@@ -11,6 +11,10 @@ requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
 
+[project.urls]
+Homepage = "https://github.com/vamshikrishnabrungi/gpx-privacy"
+Issues = "https://github.com/vamshikrishnabrungi/gpx-privacy/issues"
+
 [project.scripts]
 gpx-privacy = "gpx_privacy.cli:main"
 
