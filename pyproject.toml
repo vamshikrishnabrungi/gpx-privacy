@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpx-privacy"
+version = "0.1.0"
+description = "Inspect GPX tracks and remove sensitive locations before sharing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+gpx-privacy = "gpx_privacy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
