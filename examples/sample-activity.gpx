@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="GPX Privacy sample">
+  <metadata>
+    <name>Synthetic demo route</name>
+  </metadata>
+  <trk>
+    <name>Sample activity</name>
+    <trkseg>
+      <trkpt lat="0" lon="0"><time>2026-01-01T00:00:00Z</time></trkpt>
+      <trkpt lat="0" lon="0.01"><time>2026-01-01T00:06:00Z</time></trkpt>
+      <trkpt lat="0" lon="0.02"><time>2026-01-01T00:12:00Z</time></trkpt>
+      <trkpt lat="0" lon="0.03"><time>2026-01-01T00:18:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
